@@ -1,9 +1,17 @@
 <h1 align="center">Hi 👋, I'm Ankit Balani</h1>
 <h3 align="center">A passionate mobile application developer from India</h3>
 
+- 🔭 I’m currently working on **Flutter**
+
 - 🌱 I’m currently learning **Backend**
 
+- 👯 I’m looking to collaborate on **Flutter Projects**
+
+- 💬 Ask me about **Flutter**
+
 - 📫 How to reach me **ankitbalani17@gmail.com**
+
+- ⚡ Fun fact **I debug faster with coffee ☕ than without it.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
